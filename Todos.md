@@ -39,6 +39,14 @@
   * Enlever turbo-links
   * Upgrade à la dernière version
   * Utilisateur
+    * Droits avec cancan
+    * Intégrer les droits des groupes
+    * Redirection appropriées
+    * Droits customisés pour aller plus loin que cancan
+    * Gestion du compte
+    * Paramètres d'envois d'email
+    * Gestion des notifications
+    * Redirection correctes
     * E-mails devise
     * Inscription / Connexion
       * Réseaux sociaux
@@ -49,8 +57,6 @@
       * Simplification
     * Activités
       * Affichage (Différence entre dans le groupe ou dans le site)
-    * Paramètres du compte
-      * Envois d'e-mail
     * Envoi d'e-mails
   * Revue du code
   * Repository Manager
