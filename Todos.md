@@ -2,6 +2,7 @@
 * Design
   * Design d'e-mails
   * Responsive
+  * std-button de différentes tailles
 * Programmation
   * Vouvoiement (prof + élèves + n'import qui)
   * Footer
