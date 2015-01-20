@@ -41,13 +41,13 @@
   * Utilisateur
     * Droits avec cancan
     * Intégrer les droits des groupes
-    * Redirection appropriées
+    * Redirection appropriées √
     * Droits customisés pour aller plus loin que cancan
-    * Gestion du compte
+    * Gestion du compte √
     * Paramètres d'envois d'email
     * Gestion des notifications
-    * Redirection correctes
-    * E-mails devise
+    * Redirection correctes √
+    * E-mails devise √
     * Inscription / Connexion
       * Réseaux sociaux
       * Menu de droite
