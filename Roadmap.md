@@ -13,18 +13,22 @@
   - Disposition claire des trois cas sur une page
 * Etape 3(suivant les cas) Authentifier / Inscrire l'utilisateur √
 * Etape 4 Page de fin
+
 ## Invitation
 * Inviter par e-mail
 * Inviter un membre de collaide
 * Annuler une invitation
 * Réenvoyer un e-mail
+
 ## Accueil
 * Activités du groupe + présentation des services
+
 ## Activités
 > Activités pour:
 * Création d'un sujet
 * Commenter un sujet
 * Suppression d'un sujet
+
 ## Permissions
 ## Discussions
 ### Index des discussions
@@ -32,6 +36,7 @@
 * infinite scroll √
 * formulaire pour un nouveau sujet √
 * formulaire caché et drop-down quand clique sur un bouton (sticky)
+
 ### Show des discussion
 ## Dépot de fichiers
 ## Invitations
