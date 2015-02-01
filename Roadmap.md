@@ -25,6 +25,7 @@
 
 ## Activités
 > Activités pour:
+
 * Création d'un sujet
 * Commenter un sujet
 * Suppression d'un sujet
@@ -38,6 +39,16 @@
 * formulaire caché et drop-down quand clique sur un bouton (sticky)
 
 ### Show des discussion
+* Bonne présentation du sujet √
+* Sanitize du contenu √
+* Formulaire de réponse √
+* Formulaire de réponse en drop-down
+* Affichage des commentaire √
+* Pagination et rechargement des commentaires à la demande
+* Indicateur sticky du numéro du commentaire visualisé
+* auto-scroll vers un commentaire précis
+* Sauvegarde du dernier commentaire vu
+
 ## Dépot de fichiers
 ## Invitations
 ## Administration
