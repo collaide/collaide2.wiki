@@ -44,11 +44,12 @@
 * Formulaire de réponse √
 * Formulaire de réponse en drop-down
 * Affichage des commentaire √
-* Pagination et rechargement des commentaires à la demande
-* Indicateur sticky du numéro du commentaire visualisé
-* auto-scroll vers un commentaire précis
+* Pagination et rechargement des commentaires à la demande -> prochaine version
+* Indicateur sticky du numéro du commentaire visualisé √
+* auto-scroll vers un commentaire précis √
 * Sauvegarde du dernier commentaire vu
-
+* édition d'un message
+* édition dans la page (Ajax) d'un message
 ## Dépot de fichiers
 ## Invitations
 ## Administration
