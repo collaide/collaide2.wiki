@@ -42,7 +42,7 @@
 * Bonne présentation du sujet √
 * Sanitize du contenu √
 * Formulaire de réponse √
-* Formulaire de réponse en drop-down
+* Formulaire de réponse en drop-down √
 * Affichage des commentaire √
 * Pagination et rechargement des commentaires à la demande -> prochaine version
 * Indicateur sticky du numéro du commentaire visualisé √
