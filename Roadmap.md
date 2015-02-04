@@ -36,7 +36,7 @@
 * Lister les discussions dans un tableau √
 * infinite scroll √
 * formulaire pour un nouveau sujet √
-* formulaire caché et drop-down quand clique sur un bouton (sticky)
+* formulaire caché et drop-down quand clique sur un bouton (sticky) √
 
 ### Show des discussion
 * Bonne présentation du sujet √
@@ -50,6 +50,8 @@
 * Sauvegarde du dernier commentaire vu
 * édition d'un message
 * édition dans la page (Ajax) d'un message
+* suppression d'un commentaire
+* suppression d'un sujet
 ## Dépot de fichiers
 ## Invitations
 ## Administration
