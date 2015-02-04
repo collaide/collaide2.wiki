@@ -52,6 +52,16 @@
 * édition dans la page (Ajax) d'un message √
 * suppression d'un commentaire √
 * suppression d'un sujet √
+* Correction du sanatize (quand on souligne, ça plante)
+* Ajouter une marge de 15 px par dessus le bouton répondre
+* Renommer le bouton "Répondre" en "Annuler" lorsque le tiny mce est ouvert (pour écrire une réponse)
+* Effacer le contenu quand on clique sur annuler lorsqu'on veut éditer un message
+* Enlever la marge du menu de navigation de gauche, qu'il soit presque coller au menu du groupe
+* Ajouter les informations de la réponse (date de la réponse, et voir si autre)
+* Ok pour grisé un message sur deux, mais il faut prendre toute la div (pour que ça soit gris, du trait de début, au trait de fin)
+* Lorsqu'un message est supprimé, mettre une petit message comme quoi un message a été supprimer (sauf si personne ne l'a encore lu). 
+* Lorsqu'un message est édité, mettre une petite note "Ce message a été édité la dernière fois le ... à xh"
+
 ## Dépot de fichiers
 ## Invitations
 ## Administration
