@@ -48,10 +48,10 @@
 * Indicateur sticky du numéro du commentaire visualisé √
 * auto-scroll vers un commentaire précis √
 * Sauvegarde du dernier commentaire vu
-* édition d'un message
-* édition dans la page (Ajax) d'un message
-* suppression d'un commentaire
-* suppression d'un sujet
+* édition d'un message √
+* édition dans la page (Ajax) d'un message √
+* suppression d'un commentaire √
+* suppression d'un sujet √
 ## Dépot de fichiers
 ## Invitations
 ## Administration
