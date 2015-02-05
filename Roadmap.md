@@ -60,7 +60,7 @@
 * édition dans la page (Ajax) d'un message √
 * suppression d'un commentaire √
 * suppression d'un sujet √
-* Correction du sanatize (quand on souligne, ça plante) √ -> cf issue #1
+* Correction du sanatize (quand on souligne, ça plante) √ -> cf issue #2
 * Ajouter une marge de 15 px par dessus le bouton répondre
 * Renommer le bouton "Répondre" en "Annuler" lorsque le tiny mce est ouvert (pour écrire une réponse)
 * Effacer le contenu quand on clique sur annuler lorsqu'on veut éditer un message
