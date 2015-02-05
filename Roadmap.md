@@ -3,6 +3,14 @@
 ## Page des groupes
 ## Edition du profil
 ## Notification
+* Méthode de création des notifications √
+* Afficher les notifications non lues dans le header √
+* Page pour afficher les notifications de l'utilisateur √
+* Paramétrer quels notifications l'utilisateur veut recevoir
+* Envoyer un mail toutes les 6 heures avec les notifications qui ont été créées
+* icônes des notifications dans le header design
+* Affichage des notifications dans une beau design
+
 # Groupes
 ## Création
 * Etape 1 donner le nom du groupe √
