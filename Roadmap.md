@@ -6,8 +6,9 @@
 * Méthode de création des notifications √
 * Afficher les notifications non lues dans le header √
 * Page pour afficher les notifications de l'utilisateur √
+* Notifications quand nouvelles activités dans un groupe
 * Paramétrer quels notifications l'utilisateur veut recevoir
-* Envoyer un mail toutes les 6 heures avec les notifications qui ont été créées
+* Envoyer un mail toutes les X temps avec les notifications qui ont été créées
 * icônes des notifications dans le header design
 * Affichage des notifications dans une beau design
 
@@ -37,6 +38,15 @@
 * Création d'un sujet
 * Commenter un sujet
 * Suppression d'un sujet
+* invitation créée
+* nouvel utilisateur
+* utilisateur supprimé
+* invitation supprimée
+* paramétrer la façon d'être informée des activités d'un groupe:
+  * pour chaque activité
+  * jamais
+  * pour des activités spécifiques
+  * recevoir les activités par e-mail
 
 ## Permissions
 * Système de permission général, proche de cancan √
