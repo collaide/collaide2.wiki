@@ -28,6 +28,7 @@
 * Inviter un membre de collaide √
 * Annuler une invitation
 * Réenvoyer un e-mail
+* Page d'invitation depuis le profil
 
 ## Accueil
 * Activités du groupe + présentation des services
