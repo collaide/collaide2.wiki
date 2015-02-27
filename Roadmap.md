@@ -12,6 +12,13 @@
 * icônes des notifications dans le header design
 * Affichage des notifications dans une beau design
 
+### Créer une notification quand:
+* Groupe créé
+* Invitation reçue
+* nouvelle inscription
+* Invitation acceptée -> au sender
+* Nouvelles activités dans un groupe (selon les choix de l'utilisateur)
+
 # Groupes
 ## Création
 * Etape 1 donner le nom du groupe √
