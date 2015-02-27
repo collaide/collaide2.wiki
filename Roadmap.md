@@ -23,12 +23,11 @@
 * Etape 3(suivant les cas) Authentifier / Inscrire l'utilisateur √
 * Etape 4 Page de fin
 
-## Invitation
+## Invitation √
 * Inviter par e-mail √
 * Inviter un membre de collaide √
-* Annuler une invitation
-* Réenvoyer un e-mail
-* Page d'invitation depuis le profil
+* Annuler une invitation √
+* Page d'invitation depuis le profil √
 
 ## Accueil
 * Activités du groupe + présentation des services
@@ -87,7 +86,8 @@
 * Lorsqu'un message est édité, mettre une petite note "Ce message a été édité la dernière fois le ... à xh" √
 
 ## Dépot de fichiers
-## Invitations
 ## Administration
+- Décider quand on reçoit des notifications pour les activités du groupe (à chaque activité, tous les jours, jamais)
+
 ### Gestion des membres
 ### Visibilité du contenu
