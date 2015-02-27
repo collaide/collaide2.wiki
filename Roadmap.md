@@ -7,7 +7,6 @@
 * Afficher les notifications non lues dans le header √
 * Page pour afficher les notifications de l'utilisateur √
 * Notifications quand nouvelles activités dans un groupe
-* Paramétrer quels notifications l'utilisateur veut recevoir
 * Envoyer un mail toutes les X temps avec les notifications qui ont été créées
 * icônes des notifications dans le header design
 * Affichage des notifications dans une beau design
