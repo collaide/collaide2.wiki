@@ -48,11 +48,10 @@
 * nouvel utilisateur
 * utilisateur supprimé
 * invitation supprimée
-* paramétrer la façon d'être informée des activités d'un groupe:
-  * pour chaque activité
-  * jamais
-  * pour des activités spécifiques
-  * recevoir les activités par e-mail
+* paramétrer la façon d'être informée des activités d'un groupe: √
+  * chaque heure √
+  * jamais √
+  * chaque jours √
 
 ## Permissions
 * Système de permission général, proche de cancan √
@@ -93,7 +92,7 @@
 
 ## Dépot de fichiers
 ## Administration
-- Décider quand on reçoit des notifications pour les activités du groupe (à chaque activité, tous les jours, jamais)
+- Décider quand on reçoit des notifications pour les activités du groupe (à chaque activité, tous les jours, jamais) √
 
 ### Gestion des membres
 ### Visibilité du contenu
