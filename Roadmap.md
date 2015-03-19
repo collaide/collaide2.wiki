@@ -91,8 +91,69 @@
 * Lorsqu'un message est édité, mettre une petite note "Ce message a été édité la dernière fois le ... à xh" √
 
 ## Dépot de fichiers
+
+* Refractor the JS code
+* translations
+* afficher un  spinbar avant le chargement et un message d'erreur si besoin
+* implémentation des permissions
+* commenter un élément
+* grader une trace de chaque changement (papertrail ?)
+
+### Upload
+
+* sélection de fichiers multiples √
+* upload par drag-n-drop √
+* barre de progression √
+* arrêt de l'upload √
+* affichage des erreurs
+* upload par drag'n'drop dans un dossier
+
+### Structure
+
+* Représentation d'où l'on est dans le système de fichier (fil d'arianne) √
+* afficher quand il n'y a pas d'éléments √
+* pouvoir trier les éléments par différents attributs (nom, date de modification, ...)
+* représenter les éléments d'un dossier dans un tableau √
+* Se déplacer dans les dossiers √
+* infinite scroll
+
+### Opérations
+
+* Séléctionner plusieurs éléments pour appliquer la même opération
+* supprimer un élément √
+* afficher un message d'erreur pour la suppression d'un élément
+* afficher un spinbar pendant la suppression
+* ajouter un élément dans le presse-papier
+* déplacer un élément par drag'n'drop
+* télécharger un fichier √
+* télécharger un dossier √
+* dézipper un fichier zip
+* copier un élément depuis le presse-papier
+* déplacer un élément depuis le presse-papier
+* renomer un élément
+
+### Visualisation
+
+* afficher le fichier de différentes manières suivant son type
+    * afficher dans `<pre><code>` les fichiers de types texte
+    * ajouter la coloration syntaxique
+    * afficher un lecteur de vidéo
+    * afficher les images avec un modal pour la taille rélle
+    * afficher les pdf dans le navigateur
+* spinbar en attendant l'affichage du fichier
+* Message quand le fichier ne peut pas être affiché
+* afficher de manière claire les infos sur le fichier
+* éditer un fichier text
+    
 ## Administration
 - Décider quand on reçoit des notifications pour les activités du groupe (à chaque activité, tous les jours, jamais) √
 
 ### Gestion des membres
+
+* afficher les membres du groupe √
+* attribuer un rôle à un membre
+* supprimer un membre du groupe
+
 ### Visibilité du contenu
+
+* paramétrer quel rôle peut voir quel contenu
