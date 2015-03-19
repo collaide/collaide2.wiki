@@ -19,15 +19,15 @@
 * Nouvelles activités dans un groupe (selon les choix de l'utilisateur)
 
 # Groupes
-## Création
+## Création √
 * Etape 1 donner le nom du groupe √
 * Etape 2 Authentifier l'utilisateur
   - Utilisateur nom membre de collaide √
-  - Utilisateur membre de collaide ~
+  - Utilisateur membre de collaide √
   - Réseaux sociaux √
-  - Disposition claire des trois cas sur une page
+  - Disposition claire des trois cas sur une page √
 * Etape 3(suivant les cas) Authentifier / Inscrire l'utilisateur √
-* Etape 4 Page de fin
+* Etape 4 Page de fin √
 
 ## Invitation √
 * Inviter par e-mail √
