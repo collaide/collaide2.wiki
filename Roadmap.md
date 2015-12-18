@@ -94,7 +94,8 @@
 
 * Refractor the JS code
 * translations
-* afficher un  spinbar avant le chargement et un message d'erreur si besoin
+* afficher un  spinbar avant le chargement √
+* afficher un message d'erreur si besoin
 * implémentation des permissions
 * commenter un élément
 * grader une trace de chaque changement (papertrail ?)
@@ -135,13 +136,13 @@
 ### Visualisation
 
 * afficher le fichier de différentes manières suivant son type
-    * afficher dans `<pre><code>` les fichiers de types texte
+    * afficher dans `<pre><code>` les fichiers de types texte √
     * ajouter la coloration syntaxique
     * afficher un lecteur de vidéo
     * afficher les images avec un modal pour la taille rélle
     * afficher les pdf dans le navigateur
-* spinbar en attendant l'affichage du fichier
-* Message quand le fichier ne peut pas être affiché
+* spinbar en attendant l'affichage du fichier √
+* Message quand le fichier ne peut pas être affiché √
 * afficher de manière claire les infos sur le fichier
 * éditer un fichier text
     
