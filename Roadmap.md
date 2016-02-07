@@ -98,13 +98,14 @@
 * afficher un message d'erreur si besoin
 * implémentation des permissions
 * commenter un élément
-* grader une trace de chaque changement (papertrail ?)
+* garder une trace de chaque changement (papertrail ?)
 
 ### Upload
 
 * sélection de fichiers multiples √
 * upload par drag-n-drop √
 * barre de progression √
+* barre de progression pour multiple upload
 * arrêt de l'upload √
 * affichage des erreurs
 * upload par drag'n'drop dans un dossier
@@ -158,3 +159,36 @@
 ### Visibilité du contenu
 
 * paramétrer quel rôle peut voir quel contenu
+
+# Feature tests
+
+## Groupes
+
+### Discussions
+
+Un groupe est créé avec le créateur est un membre normal (user1). Le créateur et user1 effectuent les opérations suivantes:
+
+* Créer une nouvelle discussion
+* Répondre à une discussion
+* Editer sa discussion
+* Editer sa réponse
+* Supprimmer sa discussion
+* Supprimer sa réponse
+* Lire toutes les discussions
+
+Un administrateur peut:
+
+* Lire/Editer/supprimer n'importe quel message ou discussion
+
+### Fichiers
+
+Un groupe est créé avec le créateur est un membre normal (user1). Le créateur et user1 effectuent les opérations suivantes:
+
+* Voir les éléments du root folder [x]
+* Cliquer sur un dossier et voir ses éléments [x]
+* Ajouter un fichier
+* Créer un dossier
+* Supprimer son propre élément
+* visualiser un fichier
+* télécharger un dossier
+* télécharger un fichier
